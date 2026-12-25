@@ -117,21 +117,21 @@ The analysis indicates that the top 20% of customers contribute approximately **
 
 ## 📁 Repository Structure
 
-```text
-Python-Customer-Data-Analysis/
-│
-├── Dataset/
-│   ├── Customer_Master_Data.csv
-│   └── Customer_Transactions.csv
-│
-├── Notebook/
-│   ├── Customer Data Analysis for Business Insights.ipynb
-│   └── Customer Data Analysis for Business Insights.html
-│
-├── Visualizations/
-│
-├── README.md
-└── requirements.txt
+- 📂 [Dataset](Dataset/)
+  - [Customer_Master_Data.csv](Dataset/Customer_Master_Data.csv)
+  - [Customer_Transactions.csv](Dataset/Customer_Transactions.csv)
+
+- 📂 [Notebook](Notebook/)
+  - [Jupyter Notebook](Notebook/Customer%20Data%20Analysis%20for%20Business%20Insights.ipynb)
+  - [HTML Report](Notebook/Customer%20Data%20Analysis%20for%20Business%20Insights.html)
+
+- 📂 [Visualizations](Visualizations/)
+  - [Customer Segments](Visualizations/customer_segments.png)
+  - [Revenue by Segment](Visualizations/revenue_by_segment.png)
+  - [Recency vs Monetary](Visualizations/recency_vs_monetary.png)
+  - [Pareto Analysis](Visualizations/pareto_analysis.png)
+
+- 📝[Requirements.txt](requirements.txt)
 ```
 
 ## 🚀 How to Run the Project
