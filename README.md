@@ -93,6 +93,20 @@ Champions and Loyal Customers demonstrate strong purchasing engagement, while At
 
 The analysis indicates that the top 20% of customers contribute approximately **27.2% of total revenue**, suggesting that revenue is distributed across a broader customer base rather than concentrated among a small group.
 
+## 📊 Project Visualizations
+
+### 1. Customer Segment Distribution
+![Customer Segments](Visualizations/customer_segments.png)
+
+### 2. Revenue Contribution by Segment
+![Revenue by Segment](Visualizations/revenue_by_segment.png)
+
+### 3. Recency vs. Monetary Analysis
+![Recency vs Monetary](Visualizations/recency_vs_monetary.png)
+
+### 4. Pareto Analysis
+![Pareto Analysis](Visualizations/pareto_analysis.png)
+
 ## 💡 Business Recommendations
 
 - **Improve Customer Retention:** Target At Risk customers through personalized offers and re-engagement campaigns.
